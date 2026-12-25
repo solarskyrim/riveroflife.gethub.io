@@ -1,0 +1,73 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    min-hight:100vh;
+
+    background-color: #000000;
+    background-image: url("images/Cross.jpg");
+    color: #b1591f;
+    background-size: cover;
+    background-position:top;
+    background-repeat: no-repeat;
+
+}
+
+nav {
+    background-color: #333;
+    padding: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-right: 20px;
+    font-size: 17px;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+h1 {
+    text-align: center;
+    -webkit-text-fill-color: #000000;
+    margin-top: 50px;
+    font-size: 35px;
+}
+
+h2 {
+    text-align: center;
+    text-decoration-color: #000000;
+}
+
+p {
+    text-align: center;
+    font-size: 20px;
+    text-decoration-color: #000000;
+}
+
+.welcome {
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.info-section {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 30px 20px;
+}
+
+.services {
+    text-align: center;
+    padding: 30px 20px;
+}
+
+.service {
+    display: inline-block;
+    width: 250px;
+    margin: 10px;
+    padding: 20px;
+    border: 2px solid #56e5f0;
+    box-sizing: border-box;
+    vertical-align: top;
+}
